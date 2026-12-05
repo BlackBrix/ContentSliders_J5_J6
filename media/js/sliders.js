@@ -1,4 +1,4 @@
-/** BlackBrix Content Sliders 1.0.2 – standalone vanilla JS. */
+/** BlackBrix Content Sliders 1.0.3 – standalone vanilla JS. */
 (() => {
   'use strict';
   const selector = '.bbcs-item';
