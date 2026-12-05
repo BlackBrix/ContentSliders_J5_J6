@@ -4,7 +4,7 @@
     <author>BlackBrix</author>
     <creationDate>2026-11-07</creationDate>
     <copyright>Copyright (C) 2026 BlackBrix</copyright>
-    <license>GNU General Public License version 2 or later</license>
+    <license>GNU General Public License version 3 or later</license>
     <version>1.0.3</version>
     <description>PLG_CONTENT_BBCONTENTSLIDERS_XML_DESCRIPTION</description>
     <namespace path="src">BlackBrix\Plugin\Content\Bbcontentsliders</namespace>

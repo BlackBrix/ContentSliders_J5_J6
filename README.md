@@ -5,7 +5,7 @@ A lightweight, standalone accordion/content-slider plugin for **Joomla 5 and Joo
 **Version:** 1.0.3  
 **Plugin group:** `content`  
 **Plugin element:** `bbcontentsliders`  
-**License:** GPL-2.0-or-later
+**License:** GPL-3.0-or-later
 
 ## Features
 
@@ -115,4 +115,4 @@ The release installation ZIP is packaged from the plugin manifest and directorie
 
 ## License
 
-Copyright (C) 2026 BlackBrix. Licensed under the GNU General Public License, version 2 or (at your option) any later version (`GPL-2.0-or-later`). See [LICENSE](LICENSE).
+Copyright (C) 2026 BlackBrix. Licensed under the GNU General Public License, version 3 or (at your option) any later version (`GPL-3.0-or-later`). See [LICENSE](LICENSE).
